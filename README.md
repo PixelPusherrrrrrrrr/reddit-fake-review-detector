@@ -39,6 +39,14 @@ On any `reddit.com/r/*/comments/*` thread, it:
 
 This is a personal suspicion heuristic, not a verdict. It doesn't definitively prove anything is fake or AI-generated — it surfaces patterns (structure, timing, account behavior) that are worth a second look. Treat every flag as a prompt to think critically, not as a fact-check result. False positives and false negatives are both entirely possible.
 
+## Disclaimer
+
+This tool is provided **as-is, with no warranty of accuracy**. It does not access any private data, and it cannot verify anything with certainty — it surfaces patterns, not facts.
+
+The author is not responsible for how this tool's output is used, shared, or acted on by anyone who installs it.
+
+**Do not treat a flag as confirmation that any specific person or account is fake, a bot, or acting in bad faith.** Always use your own judgment.
+
 ## Installation
 
 This isn't published on the Chrome Web Store — you install it manually in developer mode:
